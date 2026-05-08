@@ -1,7 +1,7 @@
 FROM node:26 
 WORKDIR /mydir  
 # Copy in the source code
-COPY mysrc .
+COPY . .
 
 # Install the application dependencies
 RUN npm install
