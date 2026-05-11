@@ -1,12 +1,12 @@
-   */node_modules
-   */.env
-   */.env_*
+   node_modules/
+   *.env
+   .env_*
    .dockerignore
-   */.gitignore
+   .gitignore
    .git
-   */database
-   */docker-compose.yml
-   Docker
-   */readme.md
-   */build
-   */test
+   database/
+   docker-compose.yml
+   Dockerfile
+   readme.md
+   build/
+   test/

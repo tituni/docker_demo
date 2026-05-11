@@ -6,7 +6,7 @@
    .git
    database/
    docker-compose.yml
-   Docker
+   Dockerfile
    readme.md
    build/
    test/
