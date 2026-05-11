@@ -3,12 +3,23 @@ services:
     build: ./mysrc
     environment:
         PORT: 3000
+        BACKEND: http://fromdockerhub:3000
     ports:
         - 3001:3000
+    networks:
+        - mynetwork
   fromdockerhub:
-    image: titunidoc/dockerdemo:mysrc2
+    build: ./mysrc2_persistent                # titunidoc/dockerdemo:mysrc2
     environment:
         PORT: 3000
         URL: https://picsum.photos/200/300
-    ports:
-        - 3002:3000
+        FILEPATH: /mydir/data
+    networks:
+        - mynetwork
+    volumes:
+         - persistent-data:/mydir/data
+networks:
+    mynetwork:
+        driver: bridge
+volumes:
+    persistent-data:
